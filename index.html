@@ -1,0 +1,996 @@
+<!DOCTYPE html>
+<html lang="en" class="scroll-smooth">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Sparkle Cleaners | Premium Cleaning Contractors & Chemical Supply Harare</title>
+    <meta name="description" content="Sparkle Cleaners Harare offers elite residential, commercial, and garden cleaning contractors alongside bulk industrial & laundry chemical supply.">
+    <meta name="keywords" content="sparkle cleaners harare, cleaning services zimbabwe, once-off cleaning harare, boiler chemicals zimbabwe, laundry chemicals harare">
+    
+    <!-- Google Fonts: Plus Jakarta Sans & JetBrains Mono (For fluid telemetry details) -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@300;400;500;600;700;800&family=JetBrains+Mono:wght@400;500;700&display=swap" rel="stylesheet">
+    
+    <!-- Tailwind CSS CDN -->
+    <script src="https://cdn.tailwindcss.com"></script>
+    <script>
+        tailwind.config = {
+            theme: {
+                extend: {
+                    colors: {
+                        sparkle: {
+                            light: '#F4F9FF',
+                            white: '#FFFFFF',
+                            sky: '#0284C7',
+                            cyan: '#06B6D4',
+                            lime: '#22C55E',
+                            dark: '#0F172A',
+                            border: '#E2E8F0',
+                            slate: '#64748B'
+                        }
+                    },
+                    fontFamily: {
+                        sans: ['Plus Jakarta Sans', 'sans-serif'],
+                        mono: ['JetBrains Mono', 'monospace'],
+                    }
+                }
+            }
+        }
+    </script>
+
+    <style>
+        /* Custom Fluid Wave Scrollbar */
+        ::-webkit-scrollbar {
+            width: 6px;
+        }
+        ::-webkit-scrollbar-track {
+            background: #F4F9FF;
+        }
+        ::-webkit-scrollbar-thumb {
+            background: #06B6D4;
+            border-radius: 3px;
+        }
+        ::-webkit-scrollbar-thumb:hover {
+            background: #22C55E;
+        }
+
+        /* Ambient Header Backdrop Blurs */
+        .glass-header {
+            background: rgba(244, 249, 255, 0.85);
+            backdrop-filter: blur(20px);
+            -webkit-backdrop-filter: blur(20px);
+            border-bottom: 1px solid rgba(6, 182, 212, 0.08);
+        }
+        .organic-card {
+            background: #FFFFFF;
+            border: 1px solid rgba(6, 182, 212, 0.08);
+            transition: all 0.6s cubic-bezier(0.16, 1, 0.3, 1);
+        }
+        .organic-card:hover {
+            border-color: rgba(34, 197, 94, 0.25);
+            transform: translateY(-6px);
+            box-shadow: 0 20px 40px rgba(6, 182, 212, 0.02);
+        }
+
+        /* Scroll Progress Line */
+        #scrollTracker {
+            position: fixed;
+            top: 0;
+            left: 0;
+            height: 3px;
+            background: linear-gradient(to right, #06B6D4, #22C55E);
+            z-index: 100;
+            width: 0%;
+            transition: width 0.1s ease-out;
+        }
+
+        /* Smooth scroll triggers */
+        .reveal {
+            opacity: 0;
+            transform: translateY(20px);
+            transition: all 0.8s cubic-bezier(0.16, 1, 0.3, 1);
+        }
+        .reveal.active {
+            opacity: 1;
+            transform: translateY(0);
+        }
+
+        /* Floating bubble nodes animation */
+        .bubble-node {
+            position: fixed;
+            bottom: -50px;
+            background: rgba(6, 182, 212, 0.08);
+            border: 1px solid rgba(255, 255, 255, 0.2);
+            border-radius: 50%;
+            pointer-events: none;
+            z-index: 50;
+            animation: float-bubble 8s infinite linear;
+        }
+        @keyframes float-bubble {
+            0% { transform: translateY(0) rotate(0deg); opacity: 0; }
+            10% { opacity: 0.8; }
+            90% { opacity: 0.4; }
+            100% { transform: translateY(-105vh) rotate(360deg); opacity: 0; }
+        }
+    </style>
+</head>
+<body class="bg-sparkle-light text-sparkle-dark overflow-x-hidden antialiased font-sans relative">
+
+    <!-- Scroll Tracker -->
+    <div id="scrollTracker"></div>
+
+    <!-- Direct Zimbabwe SADC Logistics Bar -->
+    <div class="bg-sparkle-dark text-sparkle-light text-xs py-3 px-6 lg:px-12 flex justify-between items-center relative z-50">
+        <div class="flex items-center gap-6 font-medium">
+            <span class="flex items-center gap-2">
+                <span class="w-1.5 h-1.5 rounded-full bg-sparkle-cyan animate-ping"></span>
+                Headquarters: 17 Nelson Mandela, 1st Floor East Wing, Harare [1]
+            </span>
+        </div>
+        <div class="flex items-center gap-4 text-xs font-medium">
+            <a href="mailto:sparklecleaners09@gmail.com" class="hover:text-sparkle-cyan transition-colors">sparklecleaners09@gmail.com [1]</a>
+            <span class="text-white/10">|</span>
+            <a href="tel:+263772378782" class="hover:text-sparkle-lime transition-colors font-semibold">+263 77 237 8782 [1]</a>
+        </div>
+    </div>
+
+    <!-- Translucent Sticky Navigation Header -->
+    <header class="sticky top-0 z-40 glass-header transition-all duration-300" id="navbar">
+        <div class="max-w-7xl mx-auto px-6 lg:px-12 h-20 md:h-24 flex items-center justify-between">
+            
+            <!-- Brand Logo Replica (Replicating exact bubble cloud configuration) -->
+            <a href="#" class="flex items-center gap-3 select-none group" aria-label="Sparkle Cleaners Home">
+                <div class="w-12 h-12 bg-white flex items-center justify-center rounded-full border border-sparkle-border p-1 shadow-inner relative overflow-hidden group-hover:scale-105 transition-transform duration-300">
+                    <!-- Stylized Bubbles SVG -->
+                    <svg viewBox="0 0 100 100" class="w-10 h-10" fill="none" xmlns="http://www.w3.org/2000/svg">
+                        <circle cx="50" cy="50" r="20" stroke="#06B6D4" stroke-width="3" />
+                        <circle cx="35" cy="42" r="14" stroke="#22C55E" stroke-width="2.5" />
+                        <circle cx="65" cy="42" r="14" stroke="#0284C7" stroke-width="2.5" />
+                        <circle cx="42" cy="62" r="10" stroke="#22C55E" stroke-width="2" />
+                        <circle cx="58" cy="62" r="10" stroke="#06B6D4" stroke-width="2" />
+                    </svg>
+                </div>
+                <div class="flex flex-col">
+                    <span class="font-display text-lg font-extrabold tracking-tight text-sparkle-dark uppercase leading-none">Sparkle</span>
+                    <span class="text-[9px] tracking-[0.25em] uppercase text-sparkle-cyan font-bold leading-none mt-1">Cleaners Hre [1]</span>
+                </div>
+            </a>
+
+            <!-- Navigation Links -->
+            <nav class="hidden lg:flex items-center gap-8 font-sans text-xs font-semibold uppercase tracking-[0.2em]">
+                <a href="#about" class="text-sparkle-slate hover:text-sparkle-cyan transition-colors">Philosophy</a>
+                <a href="#services" class="text-sparkle-slate hover:text-sparkle-cyan transition-colors">Specialties</a>
+                <a href="#formulator" class="text-sparkle-slate hover:text-sparkle-cyan transition-colors">Formulator Estimator</a>
+                <a href="#chemicals" class="text-sparkle-slate hover:text-sparkle-cyan transition-colors font-bold text-sparkle-lime">Chemical Sourcing</a>
+            </nav>
+
+            <!-- Actions -->
+            <div class="hidden lg:flex items-center gap-6">
+                <a href="#formulator" class="px-5 py-3 bg-sparkle-cyan text-white font-sans text-[10px] tracking-wider uppercase font-bold rounded-full hover:bg-sparkle-lime transition-all duration-300">
+                    Get Custom Quote
+                </a>
+            </div>
+
+            <!-- Mobile Menu Toggle Button -->
+            <button class="lg:hidden text-sparkle-dark focus:outline-none" id="menuToggle" aria-label="Toggle navigation menu">
+                <svg class="w-6 h-6" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M4 6h16M4 12h16m-7 6h7"/></svg>
+            </button>
+        </div>
+    </header>
+
+    <!-- Mobile Navigation Drawer -->
+    <div class="fixed inset-0 bg-sparkle-light/98 backdrop-blur-xl z-30 hidden flex-col justify-center items-center px-6 transition-all duration-300" id="mobileDrawer">
+        <nav class="flex flex-col gap-6 text-center font-display text-lg text-sparkle-dark uppercase tracking-wider">
+            <a href="#about" class="hover:text-sparkle-cyan mobile-item">Philosophy</a>
+            <a href="#services" class="hover:text-sparkle-cyan mobile-item">Specialties</a>
+            <a href="#formulator" class="hover:text-sparkle-cyan mobile-item">Formulator Estimator</a>
+            <a href="#chemicals" class="hover:text-sparkle-cyan mobile-item">Chemical Sourcing</a>
+            <a href="#contact" class="px-8 py-4 bg-sparkle-cyan text-white text-xs font-bold uppercase rounded-full mt-4 mobile-item">Get Custom Quote</a>
+        </nav>
+        <button class="absolute top-6 right-6 text-sparkle-dark" id="closeDrawer" aria-label="Close menu">
+            <svg class="w-6 h-6" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M6 18L18 6M6 6l12 12"/></svg>
+        </button>
+    </div>
+
+    <!-- Liquidity-Grid Hero Section -->
+    <section class="relative min-h-[90vh] flex items-center justify-center py-24 overflow-hidden bg-sparkle-light border-b border-sparkle-border">
+        <!-- Curved backdrop wave divider representing water motion -->
+        <div class="absolute inset-y-0 right-0 w-1/2 bg-sparkle-white/40 rounded-l-[40%_100%] border-l border-sparkle-border pointer-events-none hidden lg:block"></div>
+
+        <div class="max-w-7xl mx-auto px-6 lg:px-12 z-10 w-full grid lg:grid-cols-12 gap-12 items-center">
+            
+            <div class="lg:col-span-7 flex flex-col justify-center">
+                <div class="inline-flex items-center gap-2 px-3 py-1.5 bg-sparkle-cyan/5 border border-sparkle-cyan/20 rounded-full w-fit mb-6 animate-bounce">
+                    <span class="w-1.5 h-1.5 rounded-full bg-sparkle-cyan"></span>
+                    <span class="text-[9px] font-sans font-bold uppercase tracking-[0.25em] text-sparkle-cyan">For a Sparkling Environment [1]</span>
+                </div>
+                
+                <h1 class="font-sans text-5xl sm:text-7xl font-extrabold tracking-tight text-sparkle-dark leading-[1.08] mb-6">
+                    Elite Sanitation.<br>
+                    <span class="text-sparkle-cyan">Chemical Engineering. [1]</span>
+                </h1>
+                
+                <p class="text-sparkle-slate text-sm sm:text-base max-w-xl mb-10 leading-relaxed font-light">
+                    We, at Sparkling Grace Pvt Ltd t/a Sparkle Cleaners, operate as high-grade cleaning contractors and once-off cleaning agents [1]. We also manufacture and supply premium washing powder, industrial sanitizers, and laundry care chemicals [1].
+                </p>
+
+                <div class="flex flex-col sm:flex-row gap-4">
+                    <a href="#formulator" class="px-8 py-4 bg-sparkle-cyan text-white font-sans text-xs tracking-wider uppercase font-bold rounded-full hover:bg-sparkle-lime transition-all duration-300 text-center shadow-lg shadow-sparkle-cyan/15">
+                        Formulate Instant Quote
+                    </a>
+                    <a href="#chemicals" class="px-8 py-4 border border-sparkle-border text-sparkle-dark font-sans text-xs tracking-wider uppercase font-bold rounded-full hover:bg-white transition-all duration-300 text-center">
+                        Explore Chemical Catalog
+                    </a>
+                </div>
+            </div>
+
+            <!-- Curved Organic Overlapping Image Frame -->
+            <div class="lg:col-span-5 relative flex justify-center items-center">
+                <div class="organic-card rounded-[30%_70%_70%_30%_/_30%_30%_70%_70%] overflow-hidden w-full max-w-md aspect-square relative border border-sparkle-border p-4 shadow-xl">
+                    <img src="https://images.unsplash.com/photo-1583947581924-860bda6a26df?auto=format&fit=crop&q=80&w=1000" alt="Pristine Sanitized Workspace Surface" class="w-full h-full object-cover rounded-[30%_70%_70%_30%_/_30%_30%_70%_70%]">
+                    <div class="absolute inset-0 bg-gradient-to-t from-sparkle-dark/20 to-transparent pointer-events-none"></div>
+                </div>
+            </div>
+
+        </div>
+    </section>
+
+    <!-- Liquid Manifesto / Philosophy Section -->
+    <section class="py-24 bg-white" id="about">
+        <div class="max-w-7xl mx-auto px-6 lg:px-12">
+            <div class="grid lg:grid-cols-2 gap-16 items-center">
+                <div class="reveal">
+                    <span class="text-xs font-bold uppercase tracking-[0.25em] text-sparkle-cyan mb-3 block font-sans">Corporate Protocol</span>
+                    <h2 class="font-sans text-3xl sm:text-5xl font-extrabold tracking-tight text-sparkle-dark mb-6 leading-tight">
+                        Perfect Cleansing.<br>Scientific Formulation.
+                    </h2>
+                    <p class="text-sparkle-slate mb-6 leading-relaxed text-sm sm:text-base font-light">
+                        At Sparkle Cleaners, cleaning is more than a manual chore—it is an exact science. We integrate eco-friendly household agents with robust industrial-grade boiler treatment chemicals to assure complete system and surface care [1].
+                    </p>
+                    <p class="text-sparkle-slate mb-8 leading-relaxed text-sm font-light">
+                        Whether restoring a luxury residential lawn, executing post-construction office handovers, or providing high-efficiency laundry care agents, our Harare-based technicians maintain strict quality parameters [1].
+                    </p>
+                    <div class="grid grid-cols-2 gap-6 border-t border-sparkle-border pt-8">
+                        <div>
+                            <span class="font-sans text-2xl font-bold text-sparkle-cyan block">100%</span>
+                            <span class="text-xs text-sparkle-slate uppercase tracking-wider">Biodegradable Chemical Options</span>
+                        </div>
+                        <div>
+                            <span class="font-sans text-2xl font-bold text-sparkle-lime block">Harare Yard</span>
+                            <span class="text-xs text-sparkle-slate uppercase tracking-wider">Direct Dispatch Hub [1]</span>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Capabilites Checklist -->
+                <div class="bg-sparkle-light rounded-2xl p-8 lg:p-12 border border-sparkle-border reveal shadow-sm">
+                    <h3 class="font-sans text-xs font-bold text-sparkle-dark mb-6 uppercase tracking-wider text-sparkle-cyan">Certified Sanitation Benchmarks</h3>
+                    <ul class="space-y-4 text-sm text-sparkle-slate font-light">
+                        <li class="flex items-start gap-3">
+                            <span class="w-5 h-5 rounded-full bg-sparkle-cyan/10 text-sparkle-cyan flex items-center justify-center text-xs mt-0.5 font-bold">✓</span>
+                            <span><strong>Direct Sourcing Compliance:</strong> Sourcing and manufacturing EPA-grade sanitizers and boiler treatments [1].</span>
+                        </li>
+                        <li class="flex items-start gap-3">
+                            <span class="w-5 h-5 rounded-full bg-sparkle-cyan/10 text-sparkle-cyan flex items-center justify-center text-xs mt-0.5 font-bold">✓</span>
+                            <span><strong>Once-Off & Maintenance:</strong> Dedicated teams executing complete structural handovers [1].</span>
+                        </li>
+                        <li class="flex items-start gap-3">
+                            <span class="w-5 h-5 rounded-full bg-sparkle-cyan/10 text-sparkle-cyan flex items-center justify-center text-xs mt-0.5 font-bold">✓</span>
+                            <span><strong>Lawn & Garden Calibration:</strong> Professional landscaping adjustments and routine clipping clears [1].</span>
+                        </li>
+                    </ul>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Services Capabilities Suite -->
+    <section class="py-24 bg-sparkle-light border-y border-sparkle-border" id="services">
+        <div class="max-w-7xl mx-auto px-6 lg:px-12">
+            <div class="text-center max-w-2xl mx-auto mb-16 reveal">
+                <span class="text-xs font-bold uppercase tracking-[0.25em] text-sparkle-cyan mb-3 block font-sans">Precision Specialties</span>
+                <h2 class="font-sans text-3xl sm:text-4xl font-extrabold tracking-tight text-sparkle-dark mb-4">Elite Contracting Capabilities</h2>
+                <p class="text-sparkle-slate text-sm">We provide meticulous surface preparation and structural cleaning for premium residential & commercial projects.</p>
+            </div>
+
+            <div class="grid md:grid-cols-2 lg:grid-cols-3 gap-8">
+                <!-- Service 1 -->
+                <div class="organic-card p-8 rounded-2xl flex flex-col justify-between bg-white reveal">
+                    <div>
+                        <div class="w-12 h-12 bg-sparkle-cyan/10 rounded-full flex items-center justify-center text-sparkle-cyan mb-8">
+                            <svg class="w-6 h-6" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="1.5" d="M3 12l2-2m0 0l7-7 7 7M5 10v10a1 1 0 001 1h3m10-11l2 2m-2-2v10a1 1 0 01-1 1h-3m-6 0a1 1 0 001-1v-4a1 1 0 011-1h2a1 1 0 011 1v4a1 1 0 001 1m-6 0h6"/></svg>
+                        </div>
+                        <h3 class="font-sans text-lg font-bold text-sparkle-dark mb-3">House & Apartment Cleaning [1]</h3>
+                        <p class="text-sparkle-slate text-sm leading-relaxed mb-6 font-light">
+                            Deep domestic disinfection and once-off home sanitizing utilizing premium non-allergenic surface agents [1].
+                        </p>
+                    </div>
+                    <a href="#formulator" class="text-xs font-bold uppercase tracking-wider text-sparkle-cyan hover:text-sparkle-lime transition-colors">Estimate Service →</a>
+                </div>
+
+                <!-- Service 2 -->
+                <div class="organic-card p-8 rounded-2xl flex flex-col justify-between bg-white reveal">
+                    <div>
+                        <div class="w-12 h-12 bg-sparkle-cyan/10 rounded-full flex items-center justify-center text-sparkle-cyan mb-8">
+                            <svg class="w-6 h-6" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="1.5" d="M19 21V5a2 2 0 00-2-2H7a2 2 0 00-2 2v16m14 0h2m-2 0h-5m-9 0H3m2 0h5M9 7h1m-1 4h1m4-4h1m-1 4h1m-5 10v-5a1 1 0 011-1h2a1 1 0 011 1v5m-4 0h4"/></svg>
+                        </div>
+                        <h3 class="font-sans text-lg font-bold text-sparkle-dark mb-3">Corporate & Commercial Office [1]</h3>
+                        <p class="text-sparkle-slate text-sm leading-relaxed mb-6 font-light">
+                            Detailed workplace maintenance frameworks to boost employee productivity and maintain absolute clinical cleanliness [1].
+                        </p>
+                    </div>
+                    <a href="#formulator" class="text-xs font-bold uppercase tracking-wider text-sparkle-cyan hover:text-sparkle-lime transition-colors">Estimate Service →</a>
+                </div>
+
+                <!-- Service 3 -->
+                <div class="organic-card p-8 rounded-2xl flex flex-col justify-between bg-white reveal">
+                    <div>
+                        <div class="w-12 h-12 bg-sparkle-cyan/10 rounded-full flex items-center justify-center text-sparkle-cyan mb-8">
+                            <svg class="w-6 h-6" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="1.5" d="M12 3v1m0 16v1m9-9h-1M4 12H3m15.364-6.364l-.707.707M6.343 17.657l-.707.707m12.728 0l-.707-.707M6.343 6.343l-.707-.707M14 12a4 4 0 11-8 0 4 4 0 018 0z"/></svg>
+                        </div>
+                        <h3 class="font-sans text-lg font-bold text-sparkle-dark mb-3">Lawn & Garden Maintenance [1]</h3>
+                        <p class="text-sparkle-slate text-sm leading-relaxed mb-6 font-light">
+                            Comprehensive yard landscaping, professional grass pruning, hedge alignments, and detailed garden restoration [1].
+                        </p>
+                    </div>
+                    <a href="#formulator" class="text-xs font-bold uppercase tracking-wider text-sparkle-cyan hover:text-sparkle-lime transition-colors">Estimate Service →</a>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Interactive Sparkle Estimator & Fluid Laboratory (Highly Unique) -->
+    <section class="py-24 bg-white" id="formulator">
+        <div class="max-w-5xl mx-auto px-6 lg:px-12">
+            <div class="text-center mb-16 reveal">
+                <span class="text-xs font-bold uppercase tracking-[0.25em] text-sparkle-cyan mb-3 block font-sans">Bespoke Calculator</span>
+                <h2 class="font-sans text-3xl sm:text-4xl font-extrabold tracking-tight text-sparkle-dark mb-4">Diagnostic Sparkle & Chemical Formulator</h2>
+                <p class="text-sparkle-slate text-sm">Toggle divisions to estimate once-off cleaning projects or configure bulk chemical requirements [1].</p>
+            </div>
+
+            <!-- Formulator Layout Frame -->
+            <div class="organic-card rounded-2xl p-8 lg:p-12 shadow-sm relative bg-sparkle-light">
+                <div class="grid md:grid-cols-2 gap-12">
+                    
+                    <!-- Left: Control Toggle Interface -->
+                    <div class="space-y-6">
+                        <div class="flex gap-2 bg-white p-1 rounded border border-sparkle-border">
+                            <button class="flex-1 py-2 rounded text-xs font-bold uppercase tracking-wider transition-all duration-300 bg-sparkle-cyan text-white form-mode-btn" data-mode="contracting">Once-off Cleaning [1]</button>
+                            <button class="flex-1 py-2 rounded text-xs font-bold uppercase tracking-wider transition-all duration-300 text-sparkle-slate hover:text-sparkle-dark form-mode-btn" data-mode="chemical">Chemical Sourcing [1]</button>
+                        </div>
+
+                        <!-- Panel 1: Once-off estimation inputs -->
+                        <div id="contractingPanel" class="space-y-6">
+                            <div>
+                                <label for="spaceType" class="block text-xs font-bold text-sparkle-slate uppercase tracking-wider mb-2 font-sans">Space Layout</label>
+                                <select id="spaceType" class="w-full bg-white border border-sparkle-border rounded p-3 text-sm text-sparkle-dark focus:outline-none focus:border-sparkle-cyan">
+                                    <option value="residential">Residential Sanctuary House (Sky Blue fluid)</option>
+                                    <option value="commercial">Commercial Complex / Corporate Office (Cyan Fluid)</option>
+                                    <option value="garden">Lawn & Landscape Garden (Lime Fluid)</option>
+                                </select>
+                            </div>
+                            <div>
+                                <label for="spaceSize" class="block text-xs font-bold text-sparkle-slate uppercase tracking-wider mb-2 font-sans">Area Footprint (m²)</label>
+                                <input type="range" id="spaceSize" min="20" max="1000" value="150" class="w-full accent-sparkle-cyan cursor-pointer">
+                                <div class="flex justify-between text-xs mt-2 font-sans font-bold text-sparkle-cyan">
+                                    <span>20 m²</span>
+                                    <span id="sizeDisplay">150 m²</span>
+                                    <span>1000 m²</span>
+                                </div>
+                            </div>
+                        </div>
+
+                        <!-- Panel 2: Bulk chemical formulations -->
+                        <div id="chemicalPanel" class="space-y-6 hidden">
+                            <div>
+                                <label for="chemType" class="block text-xs font-bold text-sparkle-slate uppercase tracking-wider mb-2 font-sans">Chemical Agent</label>
+                                <select id="chemType" class="w-full bg-white border border-sparkle-border rounded p-3 text-sm text-sparkle-dark focus:outline-none focus:border-sparkle-cyan">
+                                    <option value="boiler">Heavy Boiler Treatment Chemical (Amber Fluid)</option>
+                                    <option value="powder">Industrial Washing Powder / Laundry care (White Fluid)</option>
+                                    <option value="household">Household Sanitation Liquid (Aqua Fluid)</option>
+                                </select>
+                            </div>
+                            <div>
+                                <label for="chemVolume" class="block text-xs font-bold text-sparkle-slate uppercase tracking-wider mb-2 font-sans">Batch Sourcing Volume</label>
+                                <input type="range" id="chemVolume" min="50" max="5000" value="250" class="w-full accent-sparkle-lime cursor-pointer">
+                                <div class="flex justify-between text-xs mt-2 font-sans font-bold text-sparkle-lime">
+                                    <span>50 Liters/Kgs</span>
+                                    <span id="volumeDisplay">250 Liters/Kgs</span>
+                                    <span>5000 Liters/Kgs</span>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+
+                    <!-- Right: Dynamic Fluid Beaker Representation -->
+                    <div class="bg-sparkle-dark text-white rounded-xl p-8 flex flex-col justify-between">
+                        <div>
+                            <span class="text-xs uppercase tracking-wider text-sparkle-cyan font-bold font-sans block mb-4" id="formulatorHeader">Once-off Cleaning Estimates</span>
+                            
+                            <!-- Dynamic SVG Beaker with simulated fluid level and color changes -->
+                            <div class="w-full h-32 rounded border border-white/5 mb-6 relative overflow-hidden flex items-center justify-center bg-sparkle-darkest">
+                                <svg viewBox="0 0 100 100" class="w-16 h-16 text-white stroke-current stroke-1" fill="none">
+                                    <!-- Beaker glass structure -->
+                                    <path d="M35 15 H65 M50 15 V30 M38 30 H62 M38 30 L20 85 H80 L62 30 Z" stroke-width="2" />
+                                    <!-- Dynamic Beaker Fluid Level path -->
+                                    <path d="M20 85 L31 52 H69 L80 85 Z" fill="#06B6D4" id="beakerFluid" class="transition-all duration-500 opacity-60" />
+                                </svg>
+                                <span class="absolute bottom-2 right-2 text-[8px] font-mono text-sparkle-slate" id="hudState">Fluid: Active Cyan</span>
+                            </div>
+
+                            <div class="grid grid-cols-2 gap-4 text-xs font-sans border-t border-white/10 pt-4">
+                                <div>
+                                    <span class="text-sparkle-slate block" id="labelParam">Estimated Area Span</span>
+                                    <span class="font-bold text-white text-sm" id="calcParam">150 m²</span>
+                                </div>
+                                <div class="text-right">
+                                    <span class="text-sparkle-slate block" id="labelResult">Estimated Personnel</span>
+                                    <span class="font-bold text-sparkle-cyan text-sm" id="calcResult">3 Contractors</span>
+                                </div>
+                            </div>
+                        </div>
+                        <a href="#contact" class="mt-8 px-6 py-3.5 bg-sparkle-cyan text-white font-sans text-xs tracking-wider uppercase font-bold rounded-full text-center hover:bg-sparkle-lime transition-all duration-300">
+                            Book Sourcing Request [1]
+                        </a>
+                    </div>
+
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Chemical Sourcing Catalogue Highlights -->
+    <section class="py-24 bg-sparkle-light border-b border-sparkle-border" id="chemicals">
+        <div class="max-w-7xl mx-auto px-6 lg:px-12">
+            <div class="flex flex-col md:flex-row justify-between items-start md:items-end mb-16 reveal">
+                <div>
+                    <span class="text-xs font-bold uppercase tracking-[0.25em] text-sparkle-cyan mb-3 block font-display">Specialized Inventory</span>
+                    <h2 class="font-sans text-3xl sm:text-4xl font-extrabold tracking-tight text-sparkle-dark">Chemical Formulations [1]</h2>
+                </div>
+                <!-- Filtering tabs -->
+                <div class="flex flex-wrap gap-2 mt-6 md:mt-0 bg-white p-1.5 rounded-full border border-sparkle-border shadow-sm">
+                    <button class="px-5 py-2.5 rounded-full text-[10px] tracking-wider uppercase font-bold transition-all duration-300 bg-sparkle-cyan text-white filter-btn" data-filter="all">All Chemicals [1]</button>
+                    <button class="px-5 py-2.5 rounded-full text-[10px] tracking-wider uppercase font-bold transition-all duration-300 text-sparkle-slate hover:text-sparkle-dark filter-btn" data-filter="industrial">Industrial [1]</button>
+                    <button class="px-5 py-2.5 rounded-full text-[10px] tracking-wider uppercase font-bold transition-all duration-300 text-sparkle-slate hover:text-sparkle-dark filter-btn" data-filter="laundry">Laundry Care [1]</button>
+                </div>
+            </div>
+
+            <!-- Sourcing Grid -->
+            <div class="grid md:grid-cols-2 lg:grid-cols-3 gap-8">
+                <!-- Chemical 1 (Industrial) -->
+                <div class="portfolio-item organic-card rounded-2xl overflow-hidden flex flex-col justify-between bg-white reveal" data-category="industrial">
+                    <div class="aspect-video overflow-hidden relative bg-sparkle-light flex items-center justify-center p-8 border-b border-sparkle-border">
+                        <!-- Custom vector icon for boiler treatment -->
+                        <svg class="w-16 h-16 text-amber-500" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="1.5" d="M19.428 15.428a2 2 0 00-1.022-.547l-2.387-.477a6 6 0 00-3.86.517l-.318.158a6 6 0 01-3.86.517L6.05 15.21a2 2 0 00-1.806.547M8 4h8l-1 1v5.172a2 2 0 00.586 1.414l5 5c1.26 1.26.367 3.414-1.415 3.414H4.828c-1.782 0-2.674-2.154-1.414-3.414l5-5A2 2 0 009 10.172V5L8 4z"/></svg>
+                        <span class="absolute top-4 left-4 bg-amber-500 text-white text-[8px] font-bold uppercase tracking-widest px-2.5 py-1 rounded-full">Boiler Treatment [1]</span>
+                    </div>
+                    <div class="p-6">
+                        <h4 class="font-sans font-bold text-sparkle-dark text-base">Boiler Treatment Chemicals</h4>
+                        <p class="text-xs text-sparkle-slate mt-2 font-light">Custom scale-prevention polymers and chemical formulations designed for industrial heating systems [1].</p>
+                        <a href="#formulator" class="inline-block mt-4 text-xs font-mono font-bold text-sparkle-cyan hover:text-sparkle-lime transition-colors">Order Sourcing Batch →</a>
+                    </div>
+                </div>
+
+                <!-- Chemical 2 (Laundry) -->
+                <div class="portfolio-item organic-card rounded-2xl overflow-hidden flex flex-col justify-between bg-white reveal" data-category="laundry">
+                    <div class="aspect-video overflow-hidden relative bg-sparkle-light flex items-center justify-center p-8 border-b border-sparkle-border">
+                        <!-- Custom vector icon for washing powder -->
+                        <svg class="w-16 h-16 text-sparkle-cyan" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="1.5" d="M20 7l-8-4-8 4m16 0l-8 4m8-4v10l-8 4m0-10L4 7m8 4v10M4 7v10l8 4"/></svg>
+                        <span class="absolute top-4 left-4 bg-sparkle-cyan text-white text-[8px] font-bold uppercase tracking-widest px-2.5 py-1 rounded-full">Laundry Care [1]</span>
+                    </div>
+                    <div class="p-6">
+                        <h4 class="font-sans font-bold text-sparkle-dark text-base">Washing Powder & Softeners</h4>
+                        <p class="text-xs text-sparkle-slate mt-2 font-light">Premium, highly concentrated industrial washing powder formulations built for bulk hotel and hospital applications [1].</p>
+                        <a href="#formulator" class="inline-block mt-4 text-xs font-mono font-bold text-sparkle-cyan hover:text-sparkle-lime transition-colors">Order Sourcing Batch →</a>
+                    </div>
+                </div>
+
+                <!-- Chemical 3 (Industrial) -->
+                <div class="portfolio-item organic-card rounded-2xl overflow-hidden flex flex-col justify-between bg-white reveal hidden" data-category="industrial">
+                    <div class="aspect-video overflow-hidden relative bg-sparkle-light flex items-center justify-center p-8 border-b border-sparkle-border">
+                        <svg class="w-16 h-16 text-sparkle-cyan" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="1.5" d="M19 11H5m14 0a2 2 0 012 2v6a2 2 0 01-2 2H5a2 2 0 01-2-2v-6a2 2 0 012-2m14 0V9a2 2 0 00-2-2M5 11V9a2 2 0 012-2m0 0V5a2 2 0 012-2h6a2 2 0 012 2v2M7 7h10"/></svg>
+                    </div>
+                    <div class="p-6">
+                        <h4 class="font-sans font-bold text-sparkle-dark text-base">Industrial Cleaning Agents</h4>
+                        <p class="text-xs text-sparkle-slate mt-2 font-light">Concentrated chemical sanitizers, heavy degreasers, and floor-stripping liquids developed for rigorous commercial sanitation [1].</p>
+                        <a href="#formulator" class="inline-block mt-4 text-xs font-mono font-bold text-sparkle-cyan hover:text-sparkle-lime transition-colors">Order Sourcing Batch →</a>
+                    </div>
+                </div>
+
+            </div>
+        </div>
+    </section>
+
+    <!-- Detailed Safety & Sourcing FAQ Accordion -->
+    <section class="py-24 bg-white border-y border-sparkle-border" id="faq">
+        <div class="max-w-4xl mx-auto px-6 lg:px-12">
+            <div class="text-center mb-16 reveal">
+                <span class="text-xs font-bold uppercase tracking-[0.25em] text-sparkle-cyan mb-3 block font-sans">Corporate Assurance</span>
+                <h2 class="font-sans text-3xl sm:text-4xl font-extrabold tracking-tight text-sparkle-dark">Assurance & Logistics</h2>
+                <p class="text-sparkle-slate text-sm mt-3">Essential details regarding chemicals, custom formulas, and scheduling parameters [1].</p>
+            </div>
+
+            <div class="space-y-4">
+                <!-- FAQ 1 -->
+                <div class="organic-card rounded-2xl overflow-hidden reveal bg-sparkle-light">
+                    <button class="w-full px-8 py-6 flex justify-between items-center text-left font-sans font-bold text-sparkle-dark hover:text-sparkle-cyan transition-colors focus:outline-none" aria-expanded="false">
+                        <span>Are the manufactured industrial chemicals eco-friendly?</span>
+                        <svg class="w-5 h-5 text-sparkle-cyan transition-transform duration-300" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2.5" d="M19 9l-7 7-7-7"/></svg>
+                    </button>
+                    <div class="px-8 max-h-0 overflow-hidden transition-all duration-300 ease-in-out">
+                        <p class="pb-6 text-sm text-sparkle-slate leading-relaxed font-light">
+                            Yes. All laundry care, washing powders, and domestic sanitizers produced under our Sparkling Grace Pvt Ltd formulations use eco-friendly active agents that degrade naturally without building up system residues [1].
+                        </p>
+                    </div>
+                </div>
+
+                <!-- FAQ 2 -->
+                <div class="organic-card rounded-2xl overflow-hidden reveal bg-sparkle-light">
+                    <button class="w-full px-8 py-6 flex justify-between items-center text-left font-sans font-bold text-sparkle-dark hover:text-sparkle-cyan transition-colors focus:outline-none" aria-expanded="false">
+                        <span>Can you supply specialized boiler treatments to regional Harare sectors?</span>
+                        <svg class="w-5 h-5 text-sparkle-cyan transition-transform duration-300" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2.5" d="M19 9l-7 7-7-7"/></svg>
+                    </button>
+                    <div class="px-8 max-h-0 overflow-hidden transition-all duration-300 ease-in-out">
+                        <p class="pb-6 text-sm text-sparkle-slate leading-relaxed font-light">
+                            Yes. We coordinate direct freight distributions of heavy industrial chemicals and boiler treatments across Harare and broader Zimbabwean manufacturing areas directly from our main depot on Nelson Mandela [1].
+                        </p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Consultation & WhatsApp Direct Booking Form -->
+    <section class="py-24 bg-sparkle-light" id="contact">
+        <div class="max-w-7xl mx-auto px-6 lg:px-12">
+            <div class="grid lg:grid-cols-12 gap-16 items-center">
+                
+                <div class="lg:col-span-5 reveal flex flex-col justify-between h-full">
+                    <div>
+                        <span class="text-xs font-bold uppercase tracking-[0.25em] text-sparkle-cyan mb-3 block font-sans">Direct Booking Desk [1]</span>
+                        <h2 class="font-sans text-3xl sm:text-5xl font-extrabold tracking-tight text-sparkle-dark mb-6">Initialize Sanitation Plan</h2>
+                        <p class="text-sparkle-slate text-sm leading-relaxed mb-8 font-light">
+                            Planning a comprehensive office handover, purchasing bulk laundry softeners, or scheduling routine garden maintenance [1]? Submit your requirements to queue your delivery instantly.
+                        </p>
+                    </div>
+                    <div class="space-y-6 text-xs sm:text-sm text-sparkle-slate border-t border-sparkle-border pt-6">
+                        <div class="flex items-center gap-4">
+                            <span class="text-sparkle-cyan font-bold font-sans uppercase tracking-widest">Office Desk:</span>
+                            <span class="text-sparkle-dark font-sans font-medium">+263 77 237 8782 [1]</span>
+                        </div>
+                        <div class="flex items-center gap-4">
+                            <span class="text-sparkle-cyan font-bold font-sans uppercase tracking-widest">Direct Mail:</span>
+                            <span class="text-sparkle-dark font-sans font-medium">sparklecleaners09@gmail.com [1]</span>
+                        </div>
+                        <div class="flex items-center gap-4">
+                            <span class="text-sparkle-cyan font-bold font-sans uppercase tracking-widest">Location Hub:</span>
+                            <span class="text-sparkle-dark font-medium">17 Nelson Mandela, 1st Floor East Wing, Harare, Zimbabwe [1]</span>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Form Card -->
+                <div class="lg:col-span-7 reveal">
+                    <div class="organic-card rounded-2xl p-8 lg:p-12 shadow-xl relative bg-white border border-sparkle-border">
+                        <form id="autoContactForm" class="space-y-6">
+                            <div class="grid md:grid-cols-2 gap-6">
+                                <div class="flex flex-col">
+                                    <label for="name" class="text-[10px] font-bold text-sparkle-slate uppercase tracking-wider mb-2 font-sans">Client Name</label>
+                                    <input type="text" id="name" required class="bg-sparkle-light border border-sparkle-border rounded px-4 py-3 text-sm text-sparkle-dark focus:outline-none focus:border-sparkle-cyan">
+                                </div>
+                                <div class="flex flex-col">
+                                    <label for="phone" class="text-[10px] font-bold text-sparkle-slate uppercase tracking-wider mb-2 font-sans">WhatsApp Contact</label>
+                                    <input type="tel" id="phone" required placeholder="e.g. +263772378782" class="bg-sparkle-light border border-sparkle-border rounded px-4 py-3 text-sm text-sparkle-dark focus:outline-none focus:border-sparkle-cyan">
+                                </div>
+                            </div>
+                            <div class="flex flex-col">
+                                <label for="platformType" class="text-[10px] font-bold text-sparkle-slate uppercase tracking-wider mb-2 font-sans">Service / Chemical Sourcing</label>
+                                <select id="platformType" class="bg-sparkle-light border border-sparkle-border rounded px-4 py-3 text-sm text-sparkle-dark focus:outline-none focus:border-sparkle-cyan">
+                                    <option value="Residential sanctuary cleaning">Once-Off Residential Sanctuary Cleaning [1]</option>
+                                    <option value="Commercial Complex cleaning">Commercial Corporate Office Handover [1]</option>
+                                    <option value="Boiler Treatment bulk chemical purchase">Bulk Boiler Treatment Chemical Order [1]</option>
+                                    <option value="Industrial Washing Powder sourcing">Bulk Washing Powder & Laundry Care Sourcing [1]</option>
+                                </select>
+                            </div>
+                            <div class="flex flex-col">
+                                <label for="message" class="text-[10px] font-bold text-sparkle-slate uppercase tracking-wider mb-2 font-sans">Specifications, Sizing & Volume requirements</label>
+                                <textarea id="message" rows="4" required placeholder="Detail your exact layout area size (m²), chemical batch volume expectations, or specific boiler water safety parameters..." class="bg-sparkle-light border border-sparkle-border rounded px-4 py-3 text-sm text-sparkle-dark focus:outline-none focus:border-sparkle-cyan resize-none"></textarea>
+                            </div>
+                            <button type="submit" class="w-full py-4 bg-sparkle-cyan text-white font-sans text-xs tracking-widest uppercase font-bold rounded hover:bg-sparkle-lime transition-all duration-300">
+                                Send Specs to WhatsApp Dispatch
+                            </button>
+                        </form>
+
+                        <!-- Success Screen Overlay -->
+                        <div id="successOverlay" class="absolute inset-0 bg-white rounded-2xl flex flex-col items-center justify-center p-12 text-center hidden border border-sparkle-cyan/30">
+                            <div class="w-16 h-16 bg-sparkle-cyan/10 border border-sparkle-cyan rounded-full flex items-center justify-center text-sparkle-cyan mb-6">
+                                <svg class="w-8 h-8" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="3" d="M5 13l4 4L19 7"/></svg>
+                            </div>
+                            <h3 class="font-sans text-2xl font-bold text-sparkle-dark mb-2">Specifications Formulated</h3>
+                            <p class="text-sm text-sparkle-slate max-w-sm mb-6">Your data has been compiled. Launch WhatsApp below to submit your details directly to our Harare coordination team [1].</p>
+                            <a id="whatsappBtn" target="_blank" class="px-8 py-4 bg-sparkle-cyan text-white text-xs font-bold uppercase tracking-widest font-sans rounded hover:bg-sparkle-lime transition-colors mb-4">Launch WhatsApp Chat [1]</a>
+                            <button onclick="resetAutoForm()" class="text-xs text-sparkle-slate hover:text-white underline font-sans">Modify Parameters</button>
+                        </div>
+                    </div>
+                </div>
+
+            </div>
+        </div>
+    </section>
+
+    <!-- Professional Layout Footer -->
+    <footer class="bg-sparkle-dark text-sparkle-light border-t border-white/5 pt-20 pb-10 text-sparkle-slate text-sm font-light">
+        <div class="max-w-7xl mx-auto px-6 lg:px-12 grid grid-cols-1 md:grid-cols-2 lg:grid-cols-4 gap-12 mb-16">
+            
+            <div>
+                <a href="#" class="flex items-center gap-3 mb-6 select-none" aria-label="Sparkle Cleaners Home">
+                    <div class="w-10 h-10 bg-white flex items-center justify-center rounded border border-sparkle-border">
+                        <svg viewBox="0 0 200 200" class="w-8 h-8" fill="none" xmlns="http://www.w3.org/2000/svg">
+                            <circle cx="50" cy="50" r="20" stroke="#06B6D4" stroke-width="3" />
+                            <circle cx="35" cy="42" r="14" stroke="#22C55E" stroke-width="2.5" />
+                            <circle cx="65" cy="42" r="14" stroke="#0284C7" stroke-width="2.5" />
+                        </svg>
+                    </div>
+                    <div class="flex flex-col">
+                        <span class="font-display text-base font-bold tracking-tight text-white uppercase leading-none">Sparkle</span>
+                        <span class="text-[8px] tracking-[0.25em] uppercase text-sparkle-cyan font-bold leading-none mt-1">Cleaners Hre [1]</span>
+                    </div>
+                </a>
+                <p class="text-xs text-sparkle-slate leading-relaxed mb-6 font-light">
+                    Elite once-off cleaning contractors and high-grade industrial chemical manufacturers based in Harare [1].
+                </p>
+            </div>
+
+            <div>
+                <h4 class="font-display text-xs tracking-wider uppercase font-bold text-white mb-6">Capabilities</h4>
+                <ul class="space-y-3 text-xs text-sparkle-slate font-display font-medium">
+                    <li><a href="#services" class="hover:text-white transition-colors">Residential Sanitation [1]</a></li>
+                    <li><a href="#services" class="hover:text-white transition-colors">Corporate Handover [1]</a></li>
+                    <li><a href="#services" class="hover:text-white transition-colors">Comprehensive Landscaping [1]</a></li>
+                    <li><a href="#services" class="hover:text-white transition-colors">Once-off Cleaning Agents [1]</a></li>
+                </ul>
+            </div>
+
+            <div>
+                <h4 class="font-display text-xs tracking-wider uppercase font-bold text-white mb-6">Formulations</h4>
+                <ul class="space-y-3 text-xs text-sparkle-slate font-display font-medium">
+                    <li><a href="#chemicals" class="hover:text-white transition-colors">Boiler Treatment Agents [1]</a></li>
+                    <li><a href="#chemicals" class="hover:text-white transition-colors">Industrial Washing Powder [1]</a></li>
+                    <li><a href="#chemicals" class="hover:text-white transition-colors">Laundry Care Chemicals [1]</a></li>
+                    <li><a href="#chemicals" class="hover:text-white transition-colors">Household Sanitizers [1]</a></li>
+                </ul>
+            </div>
+
+            <div>
+                <h4 class="font-display text-xs tracking-wider uppercase font-bold text-white mb-6">Harare Office</h4>
+                <ul class="space-y-3 text-xs text-sparkle-slate">
+                    <li>17 Nelson Mandela</li>
+                    <li>1st Floor East Wing [1]</li>
+                    <li>Harare, Zimbabwe [1]</li>
+                    <li class="pt-2"><a href="https://wa.me/263772378782" target="_blank" rel="noopener noreferrer" class="text-sparkle-cyan hover:underline text-xs font-bold uppercase font-sans tracking-widest">WhatsApp Dispatch [1]</a></li>
+                </ul>
+            </div>
+
+        </div>
+
+        <div class="max-w-7xl mx-auto px-6 lg:px-12 border-t border-white/5 pt-10 flex flex-col md:flex-row justify-between items-center gap-6">
+            <span class="text-[10px] text-sparkle-slate">© 2026 Sparkle Cleaners. All Rights Reserved. Sparkling Grace Pvt Ltd t/a Sparkle Cleaners [1].</span>
+            <div class="flex items-center gap-6 text-[10px] text-sparkle-slate">
+                <a href="#" class="hover:text-white">Safety Policy</a>
+                <a href="#" class="hover:text-white">Privacy Policy</a>
+            </div>
+        </div>
+    </footer>
+
+    <!-- Interactive Configurator & Interface Scripts -->
+    <script>
+        // Track Scroll for Progress Bar
+        const scrollTracker = document.getElementById('scrollTracker');
+        window.addEventListener('scroll', () => {
+            const documentHeight = document.documentElement.scrollHeight - document.documentElement.clientHeight;
+            const scrolledPercentage = (window.scrollY / documentHeight) * 100;
+            if (scrollTracker) {
+                scrollTracker.style.width = scrolledPercentage + '%';
+            }
+        });
+
+        // Sticky Navbar shrink transition
+        const navbar = document.getElementById('navbar');
+        window.addEventListener('scroll', () => {
+            if (window.scrollY > 45) {
+                navbar.classList.add('shadow-md', 'py-1');
+                navbar.classList.remove('md:h-24');
+            } else {
+                navbar.classList.remove('shadow-md', 'py-1');
+                navbar.classList.add('md:h-24');
+            }
+        });
+
+        // Custom Bubble Spawner Micro-Interaction
+        const bodyNode = document.body;
+        document.addEventListener('click', (e) => {
+            // Spawn bubble at click coords
+            const bubble = document.createElement('div');
+            bubble.classList.add('bubble-node');
+            
+            // Randomize size
+            const size = Math.random() * 20 + 10;
+            bubble.style.width = `${size}px`;
+            bubble.style.height = `${size}px`;
+            
+            bubble.style.left = `${e.clientX - size/2}px`;
+            bubble.style.top = `${e.clientY - size/2}px`;
+            
+            // Override floating to start at click location
+            bubble.style.animation = 'none';
+            bubble.offsetHeight; // trigger reflow
+            bubble.style.animation = 'float-bubble 6s infinite linear';
+            bubble.style.bottom = 'auto';
+            bubble.style.transform = `translateY(0) rotate(0deg)`;
+            
+            bodyNode.appendChild(bubble);
+            
+            // Prune after animation ends
+            setTimeout(() => {
+                bubble.remove();
+            }, 6000);
+        });
+
+        // Periodic Ambient Bubble Spawning
+        setInterval(() => {
+            const bubble = document.createElement('div');
+            bubble.classList.add('bubble-node');
+            const size = Math.random() * 25 + 5;
+            bubble.style.width = `${size}px`;
+            bubble.style.height = `${size}px`;
+            bubble.style.left = `${Math.random() * 100}vw`;
+            bodyNode.appendChild(bubble);
+            setTimeout(() => {
+                bubble.remove();
+            }, 8000);
+        }, 1500);
+
+        // Mobile Drawer Toggle Mechanisms
+        const menuToggle = document.getElementById('menuToggle');
+        const mobileDrawer = document.getElementById('mobileDrawer');
+        const closeDrawer = document.getElementById('closeDrawer');
+
+        menuToggle?.addEventListener('click', () => {
+            mobileDrawer?.classList.remove('hidden');
+            mobileDrawer?.classList.add('flex');
+        });
+
+        const hideDrawer = () => {
+            mobileDrawer?.classList.add('hidden');
+            mobileDrawer?.classList.remove('flex');
+        };
+
+        closeDrawer?.addEventListener('click', hideDrawer);
+        document.querySelectorAll('.mobile-item').forEach(item => {
+            item.addEventListener('click', hideDrawer);
+        });
+
+        // Intersection Observer scroll reveals
+        const reveals = document.querySelectorAll('.reveal');
+        const revealObserver = new IntersectionObserver((entries) => {
+            entries.forEach(entry => {
+                if (entry.isIntersecting) {
+                    entry.target.classList.add('active');
+                    revealObserver.unobserve(entry.target);
+                }
+            });
+        }, { threshold: 0.1 });
+
+        reveals.forEach(reveal => {
+            revealObserver.observe(reveal);
+        });
+
+        // Sourcing Portfolio filtering code
+        const filterBtns = document.querySelectorAll('.filter-btn');
+        const portfolioItems = document.querySelectorAll('.portfolio-item');
+
+        filterBtns.forEach(btn => {
+            btn.addEventListener('click', () => {
+                // reset colorings
+                filterBtns.forEach(b => b.classList.remove('bg-sparkle-cyan', 'text-white'));
+                filterBtns.forEach(b => b.classList.add('text-sparkle-slate'));
+                
+                // set active colors
+                btn.classList.add('bg-sparkle-cyan', 'text-white');
+                btn.classList.remove('text-sparkle-slate');
+
+                const targetCategory = btn.getAttribute('data-filter');
+
+                portfolioItems.forEach(item => {
+                    const itemCategory = item.getAttribute('data-category');
+                    if (targetCategory === 'all' || itemCategory === targetCategory) {
+                        item.classList.remove('hidden');
+                        setTimeout(() => item.style.opacity = '1', 50);
+                    } else {
+                        item.style.opacity = '0';
+                        setTimeout(() => item.classList.add('hidden'), 350);
+                    }
+                });
+            });
+        });
+
+        // Interactive Sparkle & Chemical Formulator Tool
+        const formModeBtns = document.querySelectorAll('.form-mode-btn');
+        const contractingPanel = document.getElementById('contractingPanel');
+        const chemicalPanel = document.getElementById('chemicalPanel');
+
+        const formulatorHeader = document.getElementById('formulatorHeader');
+        const beakerFluid = document.getElementById('beakerFluid');
+        const hudState = document.getElementById('hudState');
+
+        const labelParam = document.getElementById('labelParam');
+        const calcParam = document.getElementById('calcParam');
+        const labelResult = document.getElementById('labelResult');
+        const calcResult = document.getElementById('calcResult');
+
+        let activeMode = "contracting";
+
+        formModeBtns.forEach(btn => {
+            btn.addEventListener('click', () => {
+                formModeBtns.forEach(b => {
+                    b.classList.remove('bg-sparkle-cyan', 'text-white');
+                    b.classList.add('text-sparkle-slate');
+                });
+                btn.classList.add('bg-sparkle-cyan', 'text-white');
+                btn.classList.remove('text-sparkle-slate');
+
+                activeMode = btn.getAttribute('data-mode');
+                if (activeMode === "contracting") {
+                    contractingPanel.classList.remove('hidden');
+                    chemicalPanel.classList.add('hidden');
+                    if (formulatorHeader) formulatorHeader.innerText = "Once-off Cleaning Estimates [1]";
+                } else {
+                    contractingPanel.classList.add('hidden');
+                    chemicalPanel.classList.remove('hidden');
+                    if (formulatorHeader) formulatorHeader.innerText = "Bulk Chemical Sourcing [1]";
+                }
+                updateEstimatorResult();
+            });
+        });
+
+        const spaceType = document.getElementById('spaceType');
+        const spaceSize = document.getElementById('spaceSize');
+        const sizeDisplay = document.getElementById('sizeDisplay');
+
+        const chemType = document.getElementById('chemType');
+        const chemVolume = document.getElementById('chemVolume');
+        const volumeDisplay = document.getElementById('volumeDisplay');
+
+        const updateEstimatorResult = () => {
+            if (activeMode === "contracting") {
+                const sizeVal = parseInt(spaceSize.value);
+                if (sizeDisplay) sizeDisplay.innerText = sizeVal + " m²";
+                if (labelParam) labelParam.innerText = "Estimated Area Span [1]";
+                if (calcParam) calcParam.innerText = sizeVal + " m²";
+                if (labelResult) labelResult.innerText = "Suggested Personnel [1]";
+
+                let suggestedStaff = Math.max(1, Math.ceil(sizeVal / 60));
+                if (calcResult) calcResult.innerText = suggestedStaff + " Contractors [1]";
+
+                // Update Fluid SVG based on selection
+                const selectType = spaceType.value;
+                if (selectType === "residential") {
+                    beakerFluid.setAttribute("fill", "#0284C7"); // Sky Blue
+                    hudState.innerText = "Fluid: Active Sky Blue";
+                } else if (selectType === "commercial") {
+                    beakerFluid.setAttribute("fill", "#06B6D4"); // Aqua/Cyan
+                    hudState.innerText = "Fluid: Active Cyan";
+                } else {
+                    beakerFluid.setAttribute("fill", "#22C55E"); // Lime Green
+                    hudState.innerText = "Fluid: Active Lime";
+                }
+
+                // Adjust beaker level according to range slider
+                const fillPercent = 85 - (sizeVal / 1000) * 35; // svg bottom H is 85
+                beakerFluid.setAttribute("d", `M20 85 L${38 - (85 - fillPercent)*0.3} ${fillPercent} H${62 + (85 - fillPercent)*0.3} L80 85 Z`);
+
+            } else {
+                const volVal = parseInt(chemVolume.value);
+                if (volumeDisplay) volumeDisplay.innerText = volVal + " L/Kg";
+                if (labelParam) labelParam.innerText = "Target Sourcing Batch [1]";
+                if (calcParam) calcParam.innerText = volVal + " L/Kg [1]";
+                if (labelResult) labelResult.innerText = "Sourcing Dispatch [1]";
+
+                let dispatchType = "Standard Cargo Dispatch";
+                if (volVal > 1500) {
+                    dispatchType = "Bulk SADC Tanker Sourcing";
+                } else if (volVal > 500) {
+                    dispatchType = "Heavy Cargo Dispatch";
+                }
+                if (calcResult) calcResult.innerText = dispatchType + " [1]";
+
+                // Update Fluid SVG color based on selection
+                const selectType = chemType.value;
+                if (selectType === "boiler") {
+                    beakerFluid.setAttribute("fill", "#D97706"); // Amber
+                    hudState.innerText = "Fluid: Boiler Amber";
+                } else if (selectType === "powder") {
+                    beakerFluid.setAttribute("fill", "#CBD5E1"); // White/Silver
+                    hudState.innerText = "Fluid: Powder White";
+                } else {
+                    beakerFluid.setAttribute("fill", "#06B6D4"); // Cyan
+                    hudState.innerText = "Fluid: Active Cyan";
+                }
+
+                // Adjust beaker level according to range slider
+                const fillPercent = 85 - (volVal / 5000) * 35; // svg bottom H is 85
+                beakerFluid.setAttribute("d", `M20 85 L${38 - (85 - fillPercent)*0.3} ${fillPercent} H${62 + (85 - fillPercent)*0.3} L80 85 Z`);
+            }
+        };
+
+        spaceType?.addEventListener('change', updateEstimatorResult);
+        spaceSize?.addEventListener('input', updateEstimatorResult);
+        chemType?.addEventListener('change', updateEstimatorResult);
+        chemVolume?.addEventListener('input', updateEstimatorResult);
+
+        // Run estimator result initial load
+        updateEstimatorResult();
+
+        // Accordion FAQs toggle logic
+        const accordionBtns = document.querySelectorAll('#faq button');
+        accordionBtns.forEach(btn => {
+            btn.addEventListener('click', () => {
+                const answerBox = btn.nextElementSibling;
+                const arrowIcon = btn.querySelector('svg');
+                const isExpanded = btn.getAttribute('aria-expanded') === 'true';
+
+                accordionBtns.forEach(otherBtn => {
+                    if (otherBtn !== btn) {
+                        otherBtn.setAttribute('aria-expanded', 'false');
+                        otherBtn.nextElementSibling.style.maxHeight = '0';
+                        otherBtn.querySelector('svg').classList.remove('rotate-180');
+                    }
+                });
+
+                if (isExpanded) {
+                    btn.setAttribute('aria-expanded', 'false');
+                    answerBox.style.maxHeight = '0';
+                    arrowIcon.classList.remove('rotate-180');
+                } else {
+                    btn.setAttribute('aria-expanded', 'true');
+                    answerBox.style.maxHeight = answerBox.scrollHeight + 'px';
+                    arrowIcon.classList.add('rotate-180');
+                }
+            });
+        });
+
+        // WhatsApp Routing Form Mechanics
+        const autoContactForm = document.getElementById('autoContactForm');
+        const successOverlay = document.getElementById('successOverlay');
+        const whatsappBtn = document.getElementById('whatsappBtn');
+
+        autoContactForm?.addEventListener('submit', (e) => {
+            e.preventDefault();
+            if (autoContactForm.checkValidity()) {
+                const nameVal = document.getElementById('name').value;
+                const phoneVal = document.getElementById('phone').value;
+                const platformVal = document.getElementById('platformType').value;
+                const messageVal = document.getElementById('message').value;
+
+                // compile structured WhatsApp string message
+                const compiledMessage = `Hello Sparkle Cleaners, my name is ${nameVal}. I would like to schedule a custom service layout consultation. %0A%0A*Target Sourcing Category:* ${platformVal}%0A*Contact Phone Coordinate:* ${phoneVal}%0A*Specifications, Sizing & Volume:* ${messageVal}`;
+                
+                // assign formatted url redirect link
+                if (whatsappBtn) {
+                    whatsappBtn.setAttribute('href', `https://wa.me/263772378782?text=${compiledMessage}`);
+                }
+
+                successOverlay?.classList.remove('hidden');
+                successOverlay?.classList.add('flex');
+            }
+        });
+
+        window.resetAutoForm = () => {
+            autoContactForm?.reset();
+            successOverlay?.classList.remove('flex');
+            successOverlay?.classList.add('hidden');
+        };
+    </script>
+</body>
+</html>
